@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Xgo First Aid Guide — v1000.0</title>
+<!-- icon embedded as base64 data URI so single-file preview shows it; icon.webp kept in package -->
+<link rel="icon" type="image/webp" href="data:image/webp;base64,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">
+<style>
+*{box-sizing:border-box}
+:root{--accent:#5eead4;--danger:#f87171;--bg:#071018;--panel:#0b1e2a;--panel2:#102a3a;--line:#1d4a5e;--text:#f4fbff;--muted:#b9d4e2;--warn:#fbbf24;--good:#34d399;--violet:#a78bfa;--cyan:#67e8f9}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--text)}
+body{font-family:Inter,"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;font-size:15.5px;font-weight:500;line-height:1.55;letter-spacing:.015em;-webkit-font-smoothing:antialiased;padding-left:68px;background:radial-gradient(900px 500px at 85% -10%,rgba(185,28,28,.32),transparent 60%),radial-gradient(700px 420px at 0% 0%,rgba(20,184,166,.22),transparent 55%),var(--bg)}
+nav.rail{position:fixed;left:0;top:0;width:60px;height:100dvh;background:#04101f;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:6px;padding:10px 6px;overflow-y:auto;scrollbar-width:thin;z-index:10;perspective:520px}
+nav.rail button{position:relative;min-height:52px;flex:0 0 auto;transform-style:preserve-3d;color:#f8fbff;text-shadow:0 1px 3px rgba(0,0,10,.9);border:1px solid rgba(248,113,113,.55);border-radius:10px;padding:8px 2px;cursor:pointer;font:inherit;font-size:11.5px;font-weight:700;line-height:1.3;display:flex;flex-direction:column;align-items:center;gap:3px;background:radial-gradient(1.5px 1.5px at 18% 22%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 78% 16%,#bae6fd 50%,transparent 51%),radial-gradient(1.2px 1.2px at 64% 78%,#fecaca 50%,transparent 51%),radial-gradient(ellipse 90% 70% at 15% 0%,rgba(220,38,38,.40),transparent 60%),radial-gradient(ellipse 90% 75% at 100% 100%,rgba(45,212,191,.30),transparent 62%),linear-gradient(150deg,#2a0f1e,#0b2a4b 45%,#03101f);box-shadow:inset 0 1px 0 rgba(255,255,255,.45),inset 0 -3px 0 rgba(2,6,20,.9),inset 0 0 14px rgba(220,38,38,.30),0 3px 0 rgba(2,6,18,.95),0 7px 14px rgba(0,0,0,.5);transition:transform .22s cubic-bezier(.2,1.65,.35,1),box-shadow .22s;animation:railPopIn .48s cubic-bezier(.2,1.65,.35,1) backwards;touch-action:manipulation}
+@keyframes railPopIn{from{opacity:0;transform:translateY(12px) translateZ(-35px) rotateX(-58deg) scale(.78)}60%{opacity:1;transform:translateY(-4px) translateZ(26px) rotateX(9deg) scale(1.07)}to{opacity:1;transform:none}}
+nav.rail button .ic{font-size:20px;line-height:1;transform:translateZ(18px);filter:drop-shadow(0 0 6px rgba(248,113,113,.85))}
+@media(hover:hover){nav.rail button:hover{transform:translateY(-3px) translateZ(24px) rotateX(7deg) rotateY(-7deg) scale(1.06);border-color:var(--accent);box-shadow:0 6px 0 rgba(2,6,18,.95),0 14px 22px rgba(0,0,0,.55),0 0 22px rgba(248,113,113,.60)}}
+nav.rail button:active{transform:translateY(2px) scale(.96)}
+nav.rail button.on{border-color:var(--accent);transform:translateY(-2px) translateZ(18px) scale(1.04);box-shadow:0 5px 0 rgba(2,6,18,.95),0 12px 20px rgba(0,0,0,.55),0 0 24px rgba(94,234,212,.70)}
+nav.rail button.on::after{content:"";position:absolute;inset:3px -3px;border:1.5px solid rgba(94,234,212,.85);border-radius:50%;transform:rotate(-16deg) scaleY(.62);pointer-events:none;background:radial-gradient(circle 4px at 88% 18%,#fde68a 0 55%,transparent 72%);animation:orbitRing 3.2s ease-in-out infinite}
+@keyframes orbitRing{0%,100%{transform:rotate(-16deg) scaleY(.62)}50%{transform:rotate(-11deg) scaleY(.68)}}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+main{max-width:980px;margin:0 auto;padding:16px 14px 40px}
+header.top{position:relative;overflow:hidden;border:1px solid var(--line);border-radius:16px;padding:18px;margin-bottom:12px;background:radial-gradient(560px 240px at 88% -30%,rgba(220,38,38,.34),transparent 62%),linear-gradient(160deg,#12303f,var(--panel));box-shadow:0 18px 44px rgba(0,0,0,.55)}
+.brand{position:relative;isolation:isolate;min-height:300px;perspective:900px;display:flex;flex-direction:column;justify-content:flex-end}
+.brand .xgo-watermark{position:absolute;z-index:0;left:50%;top:-16px;width:clamp(250px,68vw,390px);height:clamp(250px,68vw,390px);object-fit:cover;border-radius:50%;opacity:.30;pointer-events:none;transform:translateX(-50%);filter:saturate(1.3) brightness(1.12) drop-shadow(0 26px 28px rgba(0,0,0,.65)) drop-shadow(0 0 26px rgba(248,113,113,.5));-webkit-mask-image:radial-gradient(circle,#000 54%,transparent 81%);mask-image:radial-gradient(circle,#000 54%,transparent 81%);animation:wmFloat 8s ease-in-out infinite}
+@keyframes wmFloat{0%,100%{transform:translateX(-50%) rotateX(10deg) rotateY(-13deg)}50%{transform:translateX(-51%) translateY(-12px) rotateX(4deg) rotateY(10deg) scale(1.03)}}
+.brand>div{position:relative;z-index:2}
+.kicker{color:var(--accent);font-weight:800;letter-spacing:.14em;font-size:12px;text-transform:uppercase;text-shadow:0 1px 8px #000}
+h1{font-size:clamp(30px,7vw,52px);margin:4px 0 6px;line-height:1.08;text-transform:uppercase;background:linear-gradient(92deg,#fff 8%,#fecaca 38%,var(--danger) 62%,#fbbf24 105%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 3px 12px rgba(248,113,113,.35))}
+h2{font-size:clamp(20px,4.5vw,27px);margin:0 0 10px}h3{font-size:17.5px;margin:14px 0 8px}
+.sub{color:#e2f4ff;margin:0;text-shadow:0 1px 10px rgba(2,8,18,.95)}
+.badge{display:inline-block;border:1px solid var(--accent);color:var(--accent);border-radius:999px;padding:3px 11px;font-size:12px;font-weight:700;margin:10px 6px 0 0;position:relative;z-index:2;background:rgba(2,10,20,.55)}
+.badge.price{border-color:var(--warn);color:var(--warn)}
+.page{display:none}.page.on{display:block}
+.card{background:linear-gradient(155deg,rgba(16,42,58,.96),rgba(4,20,34,.96) 58%);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:12px;box-shadow:0 16px 36px rgba(0,0,0,.5),inset 0 1px 0 rgba(224,242,254,.18)}
+.card p,.card li{color:#e6f4fd}.muted{color:var(--muted);line-height:1.55}
+.honest{border:1px solid var(--warn);color:#fde68a;background:rgba(251,191,36,.08);border-radius:10px;padding:12px;margin-bottom:12px}
+.emergency{border:2px solid #ef4444;color:#fff;background:linear-gradient(90deg,rgba(185,28,28,.92),rgba(127,29,29,.92));border-radius:12px;padding:13px 14px;margin-bottom:12px;font-size:17px;font-weight:800;text-align:center;box-shadow:0 0 22px rgba(239,68,68,.45)}
+.emergency span{display:block;font-size:13.5px;font-weight:600;color:#fecaca;margin-top:3px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+button.act{background:linear-gradient(180deg,#99f6e4,var(--accent));color:#03202b;border:0;border-radius:9px;padding:11px 14px;font:inherit;font-weight:800;cursor:pointer;box-shadow:0 3px 0 #0f766e,0 8px 16px rgba(0,0,0,.4)}
+button.act:active{transform:translateY(2px)}
+button.ghost{background:rgba(4,12,24,.6);color:var(--text);border:1px solid var(--line);border-radius:9px;padding:11px 14px;font:inherit;font-weight:700;cursor:pointer}
+button.ghost.on{border-color:var(--accent);color:var(--accent);box-shadow:0 0 14px rgba(94,234,212,.35)}
+input[type=text],input[type=date],input[type=number],select,textarea{background:#03141f;color:var(--text);border:1px solid var(--line);border-radius:9px;padding:11px;font:inherit;width:100%}
+input[type=range]{width:100%;accent-color:var(--accent);height:36px}
+label{display:block;color:var(--muted);font-size:13px;margin:10px 0 4px;font-weight:700}
+figure.xgo-diagram{margin:0 0 12px;border:1px solid rgba(94,234,212,.45);border-radius:14px;padding:14px;background:rgba(3,18,30,.85)}
+figure.xgo-diagram svg{width:100%;height:auto;display:block}
+figure.xgo-diagram figcaption{color:var(--muted);margin-top:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:12px 0}
+.tile{border:1px solid var(--line);border-radius:12px;padding:12px;background:linear-gradient(145deg,rgba(248,113,113,.14),rgba(6,28,44,.92));text-align:left;color:var(--text);font:inherit;cursor:pointer}
+.tile b{color:#fff;display:block}.tile span{color:var(--muted);display:block;margin-top:4px;font-size:13.5px}
+.tile.on{border-color:var(--accent);box-shadow:0 0 16px rgba(94,234,212,.4)}
+.detail{border:1px dashed rgba(94,234,212,.55);border-radius:12px;padding:14px;margin:12px 0;background:rgba(3,22,36,.8)}
+.detail h3{margin-top:0;color:var(--accent)}
+.big{font-size:clamp(30px,8vw,48px);font-weight:800;color:var(--accent);text-shadow:0 0 22px rgba(94,234,212,.5);overflow-wrap:anywhere}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px;margin-top:12px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px;text-align:center}
+.stat b{display:block;font-size:19px;color:var(--accent);overflow-wrap:anywhere}.stat span{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.bar{height:14px;background:#03141f;border:1px solid var(--line);border-radius:999px;overflow:hidden;margin:8px 0}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--danger),var(--accent));width:0;transition:width .3s}
+a.linkcard{display:block;border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:10px;color:var(--text);text-decoration:none;background:linear-gradient(145deg,rgba(94,234,212,.12),rgba(6,28,44,.92))}
+a.linkcard b{color:var(--accent)}a.linkcard p{color:var(--muted);margin:6px 0 0}
+.tag{display:inline-block;font-size:11px;border:1px solid var(--good);color:var(--good);border-radius:999px;padding:1px 8px;margin-left:8px}
+.linkurl{font-family:ui-monospace,Menlo,Consolas,monospace;word-break:break-all;color:#a5f3fc;background:rgba(0,0,0,.35);border:1px solid var(--line);border-radius:8px;padding:9px 10px}
+.gloss{border:1px solid var(--line);border-radius:10px;padding:11px 12px;margin-bottom:8px;color:var(--muted)}.gloss b{color:var(--accent);display:block}
+.checkitem{display:flex;gap:11px;align-items:flex-start;border:1px solid var(--line);border-radius:10px;padding:11px 12px;margin-bottom:8px;background:rgba(3,22,36,.65);cursor:pointer}
+.checkitem input{width:22px;height:22px;flex:0 0 auto;accent-color:#14b8a6;margin-top:2px}
+.checkitem b{color:#fff;display:block}.checkitem span{color:var(--muted);font-size:13.5px}
+.checkitem.done{border-color:var(--good)}.checkitem.done b{color:var(--good)}
+ol.steps{line-height:1.7;padding-left:22px}
+footer{color:var(--muted);font-size:13px;line-height:1.6;padding:8px 2px}
+@media(max-width:640px){body{font-size:15px}.brand{min-height:320px}.brand .xgo-watermark{width:min(330px,86vw);height:min(330px,86vw);opacity:.27}}
+@media(prefers-reduced-motion:reduce){nav.rail button,.brand .xgo-watermark{animation:none!important;transition:none!important}.bar i{transition:none}}
+</style></head><body>
+<nav class="rail" aria-label="Sections">
+<button data-page="guide" class="on"><span class="ic">⛑️</span>Guide</button>
+<button data-page="cpr"><span class="ic">❤️</span>CPR</button>
+<button data-page="bleeding"><span class="ic">🩹</span>Bleeding</button>
+<button data-page="burns"><span class="ic">🔥</span>Burns</button>
+<button data-page="bites"><span class="ic">🐍</span>Bites</button>
+<button data-page="choking"><span class="ic">🫁</span>Choking</button>
+<button data-page="heat"><span class="ic">🌡️</span>Heat</button>
+<button data-page="kit"><span class="ic">🧰</span>Kit</button>
+<button data-page="quiz"><span class="ic">🧠</span>Quiz</button>
+<button data-page="links"><span class="ic">🔗</span>Links</button>
+<button data-page="help"><span class="ic">❓</span>Help</button>
+</nav>
+<main>
+<header class="top"><div class="brand">
+<img class="xgo-watermark" src="data:image/webp;base64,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" aria-hidden="true" alt="" title="AI-generated illustration — first aid kit with red cross, not a photograph">
+<div><div class="kicker">General education only · Australia · Not medical advice</div>
+<h1>Xgo First<br>Aid Guide</h1>
+<p class="sub">Learn the basics before you need them: the DRSABCD action plan, CPR &amp; AED overview, bleeding, burns, Australian bites &amp; stings, choking, heat &amp; cold, and a tickable kit checklist.</p>
+<span class="badge">v1000.0</span><span class="badge price">Subscription: A$20/month</span><span class="badge">By Joel Garland</span><span class="badge">General education only</span>
+</div></div><section id="xgo-subscribe" aria-label="Subscribe with Stripe or PayPal" style="max-width:960px;margin:14px auto;padding:14px 16px;border:1px solid rgba(255,201,71,.55);border-radius:16px;background:rgba(10,22,40,.88);color:#eef6ff;text-align:center;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;box-sizing:border-box">
+<div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center">
+<a href="https://buy.stripe.com/7sY14nbvdgUp8IebJM33W00" target="_blank" rel="noopener noreferrer" data-xgo-payment-provider="stripe" title="Subscribe safely on Stripe — A$20/month" style="flex:1 1 220px;max-width:360px;padding:13px 16px;border:0;border-radius:12px;background:#635bff;color:#fff;font-weight:800;cursor:pointer;opacity:1;text-decoration:none;text-align:center;display:flex;align-items:center;justify-content:center;box-sizing:border-box">💳 Subscribe with Stripe — A$20/month</a>
+<button type="button" disabled aria-disabled="true" data-xgo-payment-provider="paypal" title="PayPal subscription checkout is being set up" style="flex:1 1 220px;max-width:360px;padding:13px 16px;border:0;border-radius:12px;background:#ffc439;color:#111;font-weight:800;cursor:not-allowed;opacity:.75">🅿️ Subscribe with PayPal — A$20/month</button>
+</div>
+<p style="margin:10px 0 0;font-size:13px;line-height:1.45;color:#cfe3ff">Subscription only — software package + app included in the A$20/month subscription. Stripe checkout is live — tap Subscribe with Stripe to pay safely on Stripe. PayPal checkout is still being set up, so that button is not live yet and takes no payment. Pay only on Stripe checkout (or PayPal once live) — never by bank transfer, gift card or code — and cancel any time with Stripe or PayPal. No card details are entered in this app.</p>
+</section>
+</header>
+
+<div class="honest"><b>Honest limits — read this first:</b> This app is <b>general education only</b>. It is <b>NOT medical advice, diagnosis or treatment</b>, and it is <b>not a substitute for certified first aid training or emergency services</b>. Guidelines change — check <b>St John Ambulance Australia</b> and <b>Australian Red Cross</b> for current guidance and do a certified course. <b>When in doubt, call 000.</b> No dosage instructions and no diagnosis tool are included, on purpose.</div>
+
+<section class="page on" id="page-guide">
+<div class="emergency">🚨 In an emergency call 000 (Australia)<span>Ask for Ambulance. Stay on the line and follow the operator's instructions.</span></div>
+<figure class="xgo-diagram" aria-label="How First Aid Guide works diagram"><h3>⛑️ How it works — picture guide</h3>
+<svg viewBox="0 0 640 170" role="img" aria-label="Step flow: Check danger and response, Call 000, Learn the topics, Check your kit"><title>First Aid Guide step flow</title>
+<text x="320" y="30" text-anchor="middle" fill="#fecaca" font-size="17" font-weight="bold">Using this guide: 4 easy steps</text>
+<g><rect x="10" y="55" width="140" height="86" rx="16" fill="#3a1220" stroke="#f87171" stroke-width="2"/><circle cx="80" cy="82" r="17" fill="#b91c1c"/><text x="80" y="89" text-anchor="middle" fill="#fff" font-size="17" font-weight="bold">1</text><text x="80" y="122" text-anchor="middle" fill="#f4fbff" font-size="14" font-weight="bold">Danger &amp; response</text></g>
+<text x="160" y="105" text-anchor="middle" fill="#fbbf24" font-size="26" font-weight="bold">›</text>
+<g><rect x="170" y="55" width="140" height="86" rx="16" fill="#3a1220" stroke="#f87171" stroke-width="2"/><circle cx="240" cy="82" r="17" fill="#b91c1c"/><text x="240" y="89" text-anchor="middle" fill="#fff" font-size="17" font-weight="bold">2</text><text x="240" y="122" text-anchor="middle" fill="#f4fbff" font-size="14" font-weight="bold">Call 000</text></g>
+<text x="320" y="105" text-anchor="middle" fill="#fbbf24" font-size="26" font-weight="bold">›</text>
+<g><rect x="330" y="55" width="140" height="86" rx="16" fill="#07304a" stroke="#5eead4" stroke-width="2"/><circle cx="400" cy="82" r="17" fill="#0f766e"/><text x="400" y="89" text-anchor="middle" fill="#fff" font-size="17" font-weight="bold">3</text><text x="400" y="122" text-anchor="middle" fill="#f4fbff" font-size="14" font-weight="bold">Learn the topics</text></g>
+<text x="480" y="105" text-anchor="middle" fill="#fbbf24" font-size="26" font-weight="bold">›</text>
+<g><rect x="490" y="55" width="140" height="86" rx="16" fill="#07304a" stroke="#5eead4" stroke-width="2"/><circle cx="560" cy="82" r="17" fill="#0f766e"/><text x="560" y="89" text-anchor="middle" fill="#fff" font-size="17" font-weight="bold">4</text><text x="560" y="122" text-anchor="middle" fill="#f4fbff" font-size="14" font-weight="bold">Check your kit</text></g>
+</svg>
+<figcaption>Honest caption: this diagram shows how to use the guide for learning — it is not a substitute for certified first aid training, and in a real emergency call 000 first. The header icon is an AI-generated illustration, not a photograph.</figcaption></figure>
+
+<div class="card"><h2>DRSABCD — the action plan</h2>
+<p>Australian first aid courses teach <b>DRSABCD</b> as a memory aid for the first minutes of an emergency. Tap each step to read what it means in general terms. This is an overview for learning — a certified course teaches you to do it hands-on.</p>
+<figure class="xgo-diagram" aria-label="DRSABCD action plan diagram"><h3>DRSABCD labelled diagram</h3>
+<svg viewBox="0 0 640 250" role="img" aria-label="DRSABCD steps: Danger, Response, Send for help, Airway, Breathing, CPR, Defibrillation"><title>DRSABCD action plan</title>
+<text x="320" y="28" text-anchor="middle" fill="#fecaca" font-size="17" font-weight="bold">D R S A B C D — in order</text>
+<g font-size="14" font-weight="bold" fill="#f4fbff">
+<rect x="10" y="48" width="145" height="72" rx="14" fill="#3a1220" stroke="#f87171" stroke-width="2"/><text x="82" y="78" text-anchor="middle" font-size="22" fill="#f87171">D</text><text x="82" y="104" text-anchor="middle">Danger</text>
+<rect x="170" y="48" width="145" height="72" rx="14" fill="#3a1220" stroke="#f87171" stroke-width="2"/><text x="242" y="78" text-anchor="middle" font-size="22" fill="#f87171">R</text><text x="242" y="104" text-anchor="middle">Response</text>
+<rect x="330" y="48" width="145" height="72" rx="14" fill="#3a1220" stroke="#f87171" stroke-width="2"/><text x="402" y="78" text-anchor="middle" font-size="22" fill="#f87171">S</text><text x="402" y="104" text-anchor="middle">Send for help</text>
+<rect x="490" y="48" width="140" height="72" rx="14" fill="#07304a" stroke="#5eead4" stroke-width="2"/><text x="560" y="78" text-anchor="middle" font-size="22" fill="#5eead4">A</text><text x="560" y="104" text-anchor="middle">Airway</text>
+<rect x="90" y="140" width="145" height="72" rx="14" fill="#07304a" stroke="#5eead4" stroke-width="2"/><text x="162" y="170" text-anchor="middle" font-size="22" fill="#5eead4">B</text><text x="162" y="196" text-anchor="middle">Breathing</text>
+<rect x="250" y="140" width="145" height="72" rx="14" fill="#07304a" stroke="#5eead4" stroke-width="2"/><text x="322" y="170" text-anchor="middle" font-size="22" fill="#5eead4">C</text><text x="322" y="196" text-anchor="middle">CPR</text>
+<rect x="410" y="140" width="150" height="72" rx="14" fill="#07304a" stroke="#5eead4" stroke-width="2"/><text x="485" y="170" text-anchor="middle" font-size="22" fill="#5eead4">D</text><text x="485" y="196" text-anchor="middle">Defibrillation</text>
+</g>
+<text x="320" y="238" text-anchor="middle" fill="#b9d4e2" font-size="13">General education diagram — learn it properly in a certified course.</text>
+</svg>
+<figcaption>DRSABCD is taught by St John Ambulance Australia and Australian Red Cross. When in doubt, call 000 and follow the operator's instructions.</figcaption></figure>
+<div class="grid" id="drsGrid"></div>
+<div class="detail" id="drsDetail"></div></div>
+
+<div class="card"><h2>Start learning</h2>
+<div class="grid">
+<button class="tile" data-goto="cpr"><b>❤️ CPR &amp; AED</b><span>General overview, 30 : 2</span></button>
+<button class="tile" data-goto="bleeding"><b>🩹 Bleeding &amp; wounds</b><span>Pressure first</span></button>
+<button class="tile" data-goto="burns"><b>🔥 Burns</b><span>Cool running water, 20 minutes</span></button>
+<button class="tile" data-goto="bites"><b>🐍 Bites &amp; stings</b><span>Australian animals &amp; sea stings</span></button>
+<button class="tile" data-goto="choking"><b>🫁 Choking</b><span>Cough, back blows, chest thrusts</span></button>
+<button class="tile" data-goto="heat"><b>🌡️ Heat &amp; cold</b><span>Heatstroke &amp; hypothermia</span></button>
+<button class="tile" data-goto="kit"><b>🧰 Kit checklist</b><span>Tick, save &amp; export</span></button>
+<button class="tile" data-goto="quiz"><b>🧠 Quiz</b><span>8 questions, instant feedback</span></button>
+</div>
+<div class="stats">
+<div class="stat"><b>000</b><span>emergency (Australia)</span></div>
+<div class="stat"><b>DRSABCD</b><span>action plan</span></div>
+<div class="stat"><b>100–120</b><span>compressions / min</span></div>
+<div class="stat"><b>20 min</b><span>cool a burn</span></div>
+</div>
+<p class="muted">The best preparation is a certified first aid course with hands-on practice. This guide helps you recognise the ideas before and after that course — it does not certify you.</p>
+<button class="act" data-goto="cpr">CPR &amp; AED overview ›</button></div>
+</section>
+
+<section class="page" id="page-cpr">
+<div class="emergency">🚨 In an emergency call 000 (Australia)<span>Send someone for an AED if one is nearby. Follow the 000 operator's instructions.</span></div>
+<div class="card"><h2>❤️ CPR &amp; AED — general overview</h2>
+<p><b>General information only — do a certified course</b> to learn CPR properly with hands-on practice on a manikin. If someone is unresponsive and not breathing normally, call <b>000</b> (or send someone to call and fetch an AED), then start CPR if you are willing and able. The 000 operator can coach you.</p>
+<div class="stats">
+<div class="stat"><b>30 : 2</b><span>compressions : breaths (adult, general info)</span></div>
+<div class="stat"><b>100–120/min</b><span>compression rate</span></div>
+<div class="stat"><b>Centre</b><span>of the chest</span></div>
+<div class="stat"><b>Push hard</b><span>and fast, allow recoil</span></div>
+</div>
+<h3>Compressions (general info)</h3>
+<ul>
+<li>Place the heel of one hand in the <b>centre of the chest</b>, other hand on top, arms straight, shoulders over your hands.</li>
+<li><b>Push hard and fast</b> — about one-third of chest depth in adults — at <b>100–120 compressions per minute</b>, letting the chest come fully back up between pushes.</li>
+<li>Adult general ratio taught in Australian courses: <b>30 compressions : 2 breaths</b>, repeated. Keep interruptions as short as possible.</li>
+<li>If you are <b>unable or unwilling to give breaths</b>, hands-only CPR (continuous compressions) is far better than doing nothing.</li>
+<li>Swap with another person about every 2 minutes if you can — compressions are tiring and quality drops.</li>
+<li>Keep going until help arrives, the person recovers, an AED tells you to pause, or you physically cannot continue.</li>
+</ul>
+<h3>AED — automated external defibrillator</h3>
+<ul>
+<li>An AED is designed for the public to use: <b>turn it on and follow the voice prompts</b> exactly.</li>
+<li>Attach the pads as shown in the pictures on the pads; keep doing CPR while it is set up if someone can help.</li>
+<li>Make sure <b>nobody is touching the person</b> when the AED analyses or delivers a shock — it will tell you.</li>
+<li>After a shock (or if no shock is advised), resume CPR when the AED prompts you.</li>
+<li>You cannot be expected to decide about shocks — the AED decides. Your job is compressions, pads on, and following prompts.</li>
+</ul>
+<div class="honest"><b>Honest limits:</b> reading this page does not train or certify you in CPR. Compression depth, breaths, and child/infant differences are taught hands-on in certified courses (St John, Red Cross and others). When in doubt, call 000 — the operator will guide you.</div>
+<div class="row"><button class="act" data-goto="links">Find a certified course (official links) ›</button><button class="ghost" data-goto="guide">Back to DRSABCD</button></div></div>
+</section>
+
+<section class="page" id="page-bleeding">
+<div class="emergency">🚨 In an emergency call 000 (Australia)<span>Severe or spurting bleeding, or bleeding that won't stop: call 000 straight away.</span></div>
+<div class="card"><h2>🩹 Bleeding &amp; wounds</h2>
+<p>General education only. For severe bleeding, call <b>000</b> and follow the operator's instructions. Wear disposable gloves if available and wash hands afterwards.</p>
+<h3>Direct pressure first</h3>
+<ol class="steps">
+<li><b>Apply firm, direct pressure</b> on the wound with a clean pad, dressing or cloth. Press hard — this is the single most important step for most bleeding.</li>
+<li>Keep pressing. If blood soaks through, <b>add more padding on top</b> rather than removing the first layer.</li>
+<li><b>Elevate</b> the injured limb above heart level if you can and it does not cause more pain or move a possible fracture.</li>
+<li>Once bleeding slows, bandage the pad firmly in place and check fingers/toes beyond the bandage stay warm and pink — loosen if they go pale, blue, cold or numb.</li>
+<li>Rest the person, keep them warm, and seek medical care — urgently for deep, gaping, dirty or bite wounds, or if bleeding restarts.</li>
+</ol>
+<h3>Embedded objects</h3>
+<ul>
+<li>If something is stuck in a wound (glass, metal, wood), <b>do not remove it</b> — it may be plugging the bleeding.</li>
+<li>Press <b>around</b> the object, build padding either side to hold it still, bandage around it, and call 000 / seek urgent care.</li>
+</ul>
+<h3>Tourniquets — last resort</h3>
+<ul>
+<li>A tourniquet is only for <b>life-threatening limb bleeding</b> that direct pressure cannot control, and only if you are <b>trained</b> or being guided by <b>000 advice</b>.</li>
+<li>Improvised or loose tourniquets can make things worse. Pressure first, call 000, and follow instructions.</li>
+</ul>
+<h3>Small cuts &amp; grazes</h3>
+<ul>
+<li>Rinse with clean running water, pat dry, cover with an adhesive dressing.</li>
+<li>Seek care for wounds that are deep, won't close, keep bleeding, look infected (spreading redness, swelling, pus, fever), or if tetanus vaccination may not be up to date — ask a doctor or pharmacist, as this guide gives no individual advice.</li>
+</ul>
+<div class="row"><button class="act" data-goto="kit">Kit checklist ›</button><button class="ghost" data-goto="quiz">Try the quiz</button></div></div>
+</section>
+
+<section class="page" id="page-burns">
+<div class="emergency">🚨 In an emergency call 000 (Australia)<span>Large, deep, facial/airway or electrical burns, or a child badly burnt: call 000.</span></div>
+<div class="card"><h2>🔥 Burns &amp; scalds</h2>
+<p>General education only. The key first step for most thermal burns is cooling — fast, with water.</p>
+<ol class="steps">
+<li><b>Stop the burning:</b> move away from the heat source; smother flames with a blanket or stop-drop-roll if clothing is alight. Do not put yourself in danger.</li>
+<li><b>Cool with cool running water for 20 minutes.</b> Cool, not cold — lukewarm-to-cool tap water. Start as soon as possible; cooling within the first hours still helps.</li>
+<li>Remove jewellery and loose clothing near the burn <b>before</b> swelling starts — but <b>do not peel off</b> anything stuck to the burn.</li>
+<li><b>Cover loosely</b> with a sterile non-stick dressing or clean cling film laid over (not wrapped tightly around a limb).</li>
+<li>Keep the person warm overall — cooling a large burn can chill the whole body, especially children.</li>
+</ol>
+<h3>Do not</h3>
+<ul>
+<li><b>No ice</b> — it can damage burnt skin further.</li>
+<li><b>No butter, oils, toothpaste or home remedies</b> on a fresh burn.</li>
+<li>Do not break blisters.</li>
+</ul>
+<h3>Seek care urgently / call 000 if</h3>
+<ul>
+<li>The burn is larger than the person's palm, deep/white/charred, or painless in the centre.</li>
+<li>Face, hands, feet, joints, genitals or airway are burnt; or there was smoke inhalation, coughing or soot around nose/mouth.</li>
+<li>It is an electrical or chemical burn (for chemicals, brush off dry powder and flush with lots of water; call 000 / Poisons Information Centre 13 11 26 for guidance).</li>
+<li>The person is a baby/young child, elderly, or unwell; or signs of infection develop later.</li>
+</ul>
+<p class="muted">When in doubt, call 000 or seek medical advice promptly — burns can be deeper than they first look.</p>
+<button class="act" data-goto="bites">Bites &amp; stings ›</button></div>
+</section>
+
+<section class="page" id="page-bites">
+<div class="emergency">🚨 In an emergency call 000 (Australia)<span>Snake bite, trouble breathing, or signs of a severe allergic reaction: call 000 immediately.</span></div>
+<div class="card"><h2>🐍 Bites &amp; stings — Australia</h2>
+<p>General education only, Australian context. Guidelines differ by creature — and change — so check St John / Red Cross and follow 000 advice in a real event.</p>
+<h3>Snake &amp; funnel-web / mouse spider bites</h3>
+<ol class="steps">
+<li><b>Call 000 immediately.</b> Keep the person still and calm, lying down. Do not let them walk around.</li>
+<li>Apply a <b>pressure immobilisation bandage</b>: a firm, broad bandage over the bite, then up the limb as firmly as for a sprain, covering as much of the limb as possible.</li>
+<li><b>Splint</b> the limb to keep it completely still (a stick/board and bandage, or tie to the other leg).</li>
+<li>Mark the bite site on the outside of the bandage if you can. Note the time.</li>
+<li><b>Do not wash</b> the bite (venom traces help hospital testing), <b>do not suck</b> venom, <b>do not cut</b> the wound, no tourniquet, no ice.</li>
+<li>Do not try to catch or kill the snake/spider. A photo from a safe distance only if it causes no delay or risk.</li>
+</ol>
+<p class="muted">Pressure immobilisation is for snake and funnel-web/mouse spider bites. It is generally <b>not</b> used for redback spider bites, jellyfish, bluebottle, bee or most other stings — for redback, apply a cold pack and seek medical advice.</p>
+<h3>Jellyfish &amp; bluebottles</h3>
+<ul>
+<li><b>Tropical box jellyfish</b> (northern Australia): flood the area with <b>vinegar</b> for at least 30 seconds if available, remove tentacles with tweezers/gloved hand, <b>call 000</b>. Vinegar is for tropical box jellyfish — follow local signs and lifesaver advice.</li>
+<li><b>Bluebottle</b> (Portuguese man o' war): rinse with <b>seawater</b> (not fresh water) to remove tentacles, then immerse in <b>hot water</b> (as hot as tolerated without scalding) for pain relief, per current general guidance. Seek help if pain is severe, widespread, or the person is unwell.</li>
+<li>Any sting with trouble breathing, chest pain, widespread rash or collapse: <b>call 000</b> and be ready to start CPR.</li>
+<li>Read beach signs — stinger seasons and vinegar stations exist for a reason in the tropics.</li>
+</ul>
+<h3>Bee &amp; wasp stings, allergy &amp; anaphylaxis</h3>
+<ul>
+<li><b>Bee sting:</b> scrape the sting out sideways with a fingernail or card as quickly as possible (don't squeeze it with tweezers), wash, cold pack for pain/swelling.</li>
+<li><b>Severe allergic reaction (anaphylaxis)</b> signs: difficulty breathing, wheeze, swelling of tongue/throat, difficulty talking, dizziness/collapse, pale/floppy in children — this is life-threatening.</li>
+<li>If the person has an <b>adrenaline auto-injector (e.g. EpiPen)</b>, help them use it into the outer thigh as trained/on the device instructions, then <b>call 000</b>. Lie them flat (or sit if breathing is hard; recovery position if vomiting/unconscious and breathing). Do not stand them up.</li>
+<li>A second auto-injector may be given after about 5 minutes if no improvement and one is available — follow the person's allergy action plan and 000 advice. This guide gives no dosage instructions.</li>
+</ul>
+<h3>Ticks, leeches &amp; other bites</h3>
+<ul>
+<li>For ticks, current Australian guidance is to freeze/kill the tick in place with an ether-containing spray if available, or remove with fine tweezers close to skin — check current healthdirect/ASCIA guidance, and seek care if unwell or allergic.</li>
+<li>Animal/human bites break skin and can infect: wash well with soap and running water, cover, and seek medical care promptly.</li>
+</ul>
+<div class="row"><button class="act" data-goto="links">Official links ›</button><button class="ghost" data-goto="choking">Choking ›</button></div></div>
+</section>
+
+<section class="page" id="page-choking">
+<div class="emergency">🚨 In an emergency call 000 (Australia)<span>If the person cannot breathe, speak or cough effectively, call 000 (or send someone) straight away.</span></div>
+<div class="card"><h2>🫁 Choking</h2>
+<p>General education only. Choking first aid differs for babies, children and adults — learn it hands-on in a certified course.</p>
+<h3>If they can cough</h3>
+<ul>
+<li><b>Encourage coughing</b> — an effective cough is the best way to clear the airway. Stay with them, reassure them, and watch closely.</li>
+<li>Do not slap their back while they are coughing effectively, and do not put fingers in their mouth.</li>
+</ul>
+<h3>If they cannot breathe / cough is ineffective (adult &amp; child general info)</h3>
+<ol class="steps">
+<li><b>Call 000</b> or send someone to call.</li>
+<li>Give up to <b>5 sharp back blows</b> between the shoulder blades with the heel of your hand, leaning the person forward.</li>
+<li>If that fails, give up to <b>5 chest thrusts</b> — sharp pushes to the centre of the chest (same place as CPR compressions, but slower and separate).</li>
+<li>Alternate back blows and chest thrusts, checking the mouth between sets and removing only objects you can clearly see.</li>
+<li>If the person becomes unresponsive, lower them to the ground and start <b>CPR</b> (see CPR page), checking the mouth before breaths.</li>
+</ol>
+<ul>
+<li>For <b>babies</b>, the technique is different (back blows and chest thrusts with the baby supported face-down then face-up) — do a certified course if you care for infants.</li>
+<li>Even if the object clears, seek medical advice — thrusts can cause injury and fragments can remain.</li>
+<li>Prevention: cut food small for children, supervise eating, keep small objects, coins and button batteries away from kids. Suspected button battery swallowing is an emergency — call 000 / Poisons 13 11 26 immediately.</li>
+</ul>
+<button class="act" data-goto="heat">Heat &amp; cold ›</button></div>
+</section>
+
+<section class="page" id="page-heat">
+<div class="emergency">🚨 In an emergency call 000 (Australia)<span>Confused, collapsed, very hot skin, or shivering that stops with confusion: call 000.</span></div>
+<div class="card"><h2>🌡️ Heat &amp; cold</h2>
+<p>General education only. Australian summers make heat illness a real risk; cold water and winter nights cause hypothermia too.</p>
+<h3>Heat exhaustion vs heatstroke</h3>
+<ul>
+<li><b>Heat exhaustion:</b> heavy sweating, thirst, headache, nausea, cramps, pale/clammy skin, weakness. Move to shade/cool place, loosen clothing, cool with wet cloths/fanning, sip water if fully conscious. Seek care if vomiting, worsening, or not improving.</li>
+<li><b>Heatstroke — emergency:</b> very hot skin (may be dry), confusion, slurred speech, seizures, collapse, rapid pulse. <b>Call 000</b> and <b>cool rapidly</b>: cold-water immersion if available and safe, otherwise wet the whole body and fan vigorously, ice packs to neck/armpits/groin. Do not give fluids if confused or unconscious.</li>
+<li>Never leave children or pets in a parked car. Plan shade, water, hats and rest breaks on hot days; check on elderly neighbours in heatwaves.</li>
+</ul>
+<h3>Hypothermia (dangerously cold)</h3>
+<ul>
+<li>Signs: intense shivering that may stop as it worsens, cold pale skin, clumsiness, confusion, slurred speech, drowsiness.</li>
+<li>Move to shelter, remove wet clothing gently, <b>warm gradually</b> with dry blankets (including head), warm drinks only if fully conscious and able to swallow.</li>
+<li>Handle gently, avoid vigorous rubbing and avoid very hot water directly on cold skin.</li>
+<li><b>Call 000</b> for confusion, drowsiness, slow breathing, or if the person is a child/elderly or was in cold water. Be ready for CPR if they become unresponsive and not breathing normally.</li>
+</ul>
+<h3>Frostbite (uncommon in most of Australia)</h3>
+<ul>
+<li>Numb, pale/hard skin after extreme cold: protect from further cold, do not rub, do not use very hot water, seek urgent medical care.</li>
+</ul>
+<button class="act" data-goto="kit">Kit checklist ›</button></div>
+</section>
+
+<section class="page" id="page-kit">
+<div class="emergency">🚨 In an emergency call 000 (Australia)<span>A kit helps only if you can find it — keep it stocked, in date, and where people know.</span></div>
+<div class="card"><h2>🧰 First aid kit checklist</h2>
+<p>Tick what your kit has. Ticks save in <b>this browser only</b> (localStorage) — no account, nothing uploaded. <b>Check expiry dates</b> regularly and replace used or out-of-date items. Keep <b>personal medications</b> as prescribed for the people in your household, stored safely away from children — this guide gives no dosage instructions.</p>
+<div class="stats">
+<div class="stat"><b id="kitCount">0 / 0</b><span>items ticked</span></div>
+<div class="stat"><b id="kitPct">0%</b><span>kit complete</span></div>
+</div>
+<div class="bar"><i id="kitBar"></i></div>
+<div id="kitList" style="margin-top:12px"></div>
+<div class="row" style="margin-top:12px">
+<button class="act" id="kitExport">Export checklist</button>
+<button class="ghost" id="kitCopy">Copy checklist</button>
+<button class="ghost" id="kitAll">Tick all</button>
+<button class="ghost" id="kitClear">Clear ticks</button>
+</div>
+<p class="muted" id="kitMsg"></p>
+<div class="honest"><b>Honest limits:</b> this is a general household checklist, not a workplace compliance list. Workplaces, vehicles, boats and remote travel have their own requirements — check Safe Work Australia / your state regulator and St John / Red Cross kit guidance.</div></div>
+</section>
+
+<section class="page" id="page-quiz">
+<div class="emergency">🚨 In an emergency call 000 (Australia)<span>The quiz is for learning. In a real emergency, call 000 first.</span></div>
+<div class="card"><h2>🧠 First aid quiz</h2>
+<p>Eight questions from this guide. Tap an answer for instant feedback. A perfect score here is <b>not</b> a first aid certificate — do a certified course.</p>
+<div id="quizBox"></div>
+<div class="row"><button class="act" id="quizRestart">Restart quiz</button><span class="muted" id="quizScore"></span></div></div>
+</section>
+
+<section class="page" id="page-links">
+<div class="emergency">🚨 In an emergency call 000 (Australia)<span>Links are for learning and courses — not for emergencies. Call 000.</span></div>
+<div class="card"><h2>🔗 Official links</h2>
+<p>Learn from the official sources and book a certified course. Tap a card for detail and a copyable link. Links need internet and open in a new tab.</p>
+<div id="linkList"></div>
+<div class="detail" id="linkDetail"></div></div>
+</section>
+
+<section class="page" id="page-help">
+<div class="emergency">🚨 In an emergency call 000 (Australia)<span>When in doubt, call 000 and follow the operator's instructions.</span></div>
+<div class="card"><h2>❓ Help &amp; honest limits</h2>
+<h3>How to use this guide</h3>
+<ol class="steps">
+<li><b>Learn DRSABCD</b> on the Guide page — Danger, Response, Send for help, Airway, Breathing, CPR, Defibrillation.</li>
+<li><b>Read each topic</b> before you need it: CPR &amp; AED, bleeding, burns, bites &amp; stings, choking, heat &amp; cold.</li>
+<li><b>Check your kit</b> with the tickable checklist and replace out-of-date items.</li>
+<li><b>Book a certified course</b> via the official links — hands-on practice is what saves lives.</li>
+</ol>
+<p class="muted">The labelled picture guide is on the Guide page. Use the left icon rail to switch pages; everything works offline except the official links.</p>
+<h3>Honest limits</h3>
+<ul>
+<li><b>General education only.</b> This app is <b>NOT medical advice, diagnosis or treatment</b> for any person or situation.</li>
+<li><b>Not a substitute</b> for certified first aid training, a doctor, or emergency services. Reading it does not certify you.</li>
+<li><b>Guidelines change</b> — check St John Ambulance Australia and Australian Red Cross for current guidance.</li>
+<li><b>When in doubt, call 000</b> (Australia) and follow the operator's instructions.</li>
+<li>No dosage instructions and no diagnosis tool are included, on purpose. For poisons advice in Australia: Poisons Information Centre 13 11 26.</li>
+<li>Child and infant techniques differ from adult general info here — learn them in a certified course.</li>
+<li>Not affiliated with St John Ambulance Australia, Australian Red Cross, healthdirect or Triple Zero. Names belong to their owners.</li>
+<li>Privacy: checklist ticks stay in localStorage on this device. No account, no tracking, no network calls except links you tap.</li>
+<li>The header icon is an <b>AI-generated illustration — not a photograph</b>.</li>
+</ul>
+<div class="row">
+<button class="act" data-goto="guide">Back to Guide</button>
+<button class="ghost" data-goto="links">Official links</button>
+<button class="ghost" data-goto="kit">Kit checklist</button>
+</div></div>
+</section>
+
+<footer>© 2026 Joel Garland / Xgo — All Rights Reserved. Xgo First Aid Guide v1000.0 · Subscription: A$20/month · By Joel Garland. General education only — NOT medical advice, diagnosis or treatment; not a substitute for certified first aid training or emergency services. In an emergency call 000 (Australia). Ask first before coding, pull request only, at least one approval from moelzy, moelzy merges.</footer>
+</main>
+<script>
+"use strict";
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function showPage(p){$$(".page").forEach(x=>x.classList.toggle("on",x.id==="page-"+p));
+$$("nav.rail button").forEach(b=>b.classList.toggle("on",b.dataset.page===p));window.scrollTo({top:0});}
+$$("nav.rail button").forEach(b=>b.addEventListener("click",()=>showPage(b.dataset.page)));
+$$("[data-goto]").forEach(b=>b.addEventListener("click",()=>showPage(b.dataset.goto)));
+
+/* DRSABCD */
+const DRS=[
+{letter:"D",name:"Danger",body:"Check for danger to you, bystanders and the person — traffic, fire, electricity, water, falling objects. Do not become the next casualty. Only approach when it is safe, or make it safe first."},
+{letter:"R",name:"Response",body:"Check if the person responds: talk loudly, squeeze their shoulders. If they respond, keep them still, find out what happened, and get help. If no response, shout for help and move to S."},
+{letter:"S",name:"Send for help",body:"Call 000 (Australia) yourself or send a specific person: 'You — call 000, ask for an ambulance, then come back and tell me.' Send someone for an AED and first aid kit if available."},
+{letter:"A",name:"Airway",body:"Open the airway: tilt the head back slightly and lift the chin (general info; taught hands-on in courses). Clear only visible obstructions from the mouth — no blind finger sweeps."},
+{letter:"B",name:"Breathing",body:"Look, listen and feel for normal breathing for up to 10 seconds. Occasional gasps are not normal breathing. If not breathing normally, start CPR. If breathing normally and unresponsive, place in the recovery position and monitor."},
+{letter:"C",name:"CPR",body:"Start chest compressions: centre of chest, push hard and fast, 100–120 per minute, 30 compressions : 2 breaths for adults (general info). Hands-only if unable or unwilling to give breaths. See the CPR page."},
+{letter:"D",name:"Defibrillation",body:"Apply an AED as soon as one arrives: turn it on, attach pads as pictured, and follow the voice prompts. Ensure nobody touches the person during analysis or shock, then resume CPR when prompted."}];
+function showDrs(i){const d=DRS[i];
+$$("#drsGrid .tile").forEach((t,j)=>t.classList.toggle("on",j===i));
+$("#drsDetail").innerHTML="<h3>"+d.letter+" — "+d.name+"</h3><p>"+d.body+"</p><p class='muted'>Step "+(i+1)+" of 7 · General education only — learn DRSABCD hands-on in a certified course. When in doubt, call 000.</p>";}
+$("#drsGrid").innerHTML=DRS.map((d,i)=>"<button class='tile' data-drs='"+i+"'><b>"+d.letter+" — "+d.name+"</b><span>Step "+(i+1)+" of DRSABCD</span></button>").join("");
+$$("#drsGrid .tile").forEach(t=>t.addEventListener("click",()=>showDrs(+t.dataset.drs)));
+showDrs(0);
+
+/* kit checklist */
+const KIT=[
+{name:"Adhesive dressings (assorted)",note:"For small cuts and grazes; check expiry / sterility date."},
+{name:"Sterile gauze pads",note:"For pressure on bleeding and covering wounds."},
+{name:"Non-stick wound dressings",note:"Useful for burns and grazes; check expiry."},
+{name:"Conforming bandages",note:"To hold dressings and apply pressure immobilisation."},
+{name:"Triangular bandage",note:"Sling, padding, or pressure immobilisation help."},
+{name:"Adhesive tape",note:"Secures dressings; replace if it loses stick."},
+{name:"Antiseptic wipes",note:"Cleaning around minor wounds; check expiry."},
+{name:"Saline solution",note:"Rinsing wounds and eyes; check expiry."},
+{name:"Tweezers",note:"Splinters and tentacle removal."},
+{name:"Scissors",note:"Cutting tape, bandages and clothing if needed."},
+{name:"Disposable gloves",note:"Several pairs; protect you and the person."},
+{name:"CPR face shield / barrier",note:"For rescue breaths if trained and willing; check expiry."},
+{name:"Instant cold pack",note:"Sprains and some stings; check expiry, single use."},
+{name:"Emergency (space) blanket",note:"Keeping a person warm and sheltered."},
+{name:"Safety pins",note:"Securing bandages and slings."},
+{name:"Torch + spare batteries",note:"Seeing the injury, signalling, night emergencies."},
+{name:"Notepad & pencil",note:"Times, symptoms, what happened — for paramedics."},
+{name:"Personal medications",note:"As prescribed for your household, in date, stored safely from children. No dosage advice in this guide."},
+{name:"Adrenaline auto-injector (if prescribed)",note:"e.g. EpiPen for a household member with allergy action plan; check expiry."},
+{name:"First aid booklet / action plans",note:"Current St John / Red Cross guide and personal allergy/asthma plans."}];
+const KIT_KEY="xgo-first-aid-guide-kit";
+function loadKit(){try{return JSON.parse(localStorage.getItem(KIT_KEY))||{}}catch(e){return{}}}
+function saveKit(k){localStorage.setItem(KIT_KEY,JSON.stringify(k))}
+function renderKit(){const k=loadKit();const done=KIT.filter((_,i)=>k[i]).length;
+$("#kitCount").textContent=done+" / "+KIT.length;
+$("#kitPct").textContent=Math.round(done/KIT.length*100)+"%";
+$("#kitBar").style.width=(done/KIT.length*100)+"%";
+$("#kitList").innerHTML=KIT.map((item,i)=>"<label class='checkitem"+(k[i]?" done":"")+"'><input type='checkbox' data-kit='"+i+"'"+(k[i]?" checked":"")+"><span><b>"+esc(item.name)+"</b><span>"+esc(item.note)+"</span></span></label>").join("");
+$$("#kitList [data-kit]").forEach(c=>c.addEventListener("change",()=>{const k2=loadKit();k2[+c.dataset.kit]=c.checked;saveKit(k2);renderKit();
+$("#kitMsg").textContent=c.checked?"Ticked — saved in this browser only.":"Unticked — saved in this browser only.";}));}
+function kitText(){const k=loadKit();return "Xgo First Aid Guide — kit checklist\n"+
+KIT.map((item,i)=>(k[i]?"[x] ":"[ ] ")+item.name).join("\n")+
+"\n\nCheck expiry dates. General education only — not medical advice. Emergency: call 000 (Australia).";}
+$("#kitExport").addEventListener("click",()=>{const blob=new Blob([kitText()],{type:"text/plain"});
+const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="xgo-first-aid-guide-kit.txt";a.click();
+setTimeout(()=>URL.revokeObjectURL(a.href),2000);$("#kitMsg").textContent="Exported checklist file.";});
+$("#kitCopy").addEventListener("click",async()=>{try{await navigator.clipboard.writeText(kitText());$("#kitMsg").textContent="Checklist copied to clipboard.";}
+catch(e){$("#kitMsg").textContent="Copy not available in this browser — use Export checklist.";}});
+$("#kitAll").addEventListener("click",()=>{const k={};KIT.forEach((_,i)=>k[i]=true);saveKit(k);renderKit();$("#kitMsg").textContent="All ticked — now check the expiry dates for real.";});
+$("#kitClear").addEventListener("click",()=>{saveKit({});renderKit();$("#kitMsg").textContent="Ticks cleared from this browser.";});
+renderKit();
+
+/* quiz */
+const QUIZ=[
+{q:"What does the first D in DRSABCD stand for?",a:["Defibrillation","Danger","Dial 000"],c:1,why:"Danger first — check it is safe for you, bystanders and the person."},
+{q:"In Australia, what number do you call in an emergency?",a:["911","000","112 only"],c:1,why:"Call 000 and ask for Ambulance. Stay on the line."},
+{q:"Adult CPR general ratio and rate taught in Australian courses?",a:["15 : 2 at 60/min","30 : 2 at 100–120/min","5 : 1 at 200/min"],c:1,why:"30 compressions : 2 breaths, push hard and fast at 100–120 per minute, centre of chest."},
+{q:"First step for most bleeding?",a:["Tourniquet straight away","Firm direct pressure","Wash it for 20 minutes"],c:1,why:"Direct pressure first; elevate if you can; call 000 for severe bleeding."},
+{q:"How long do you cool a burn under cool running water?",a:["1 minute","20 minutes","Until it stops hurting, with ice"],c:1,why:"20 minutes of cool running water. No ice, no butter."},
+{q:"For a suspected snake bite in Australia you should…",a:["Wash and suck the bite","Pressure immobilisation bandage + splint + call 000","Apply a tourniquet and walk to hospital"],c:1,why:"Keep still, pressure immobilisation bandage, splint, call 000. Don't wash, suck or cut."},
+{q:"Tropical box jellyfish sting — first aid generally includes…",a:["Vinegar, then call 000","Fresh water rinse only","Pressure immobilisation bandage"],c:0,why:"Vinegar for tropical box jellyfish, remove tentacles, call 000. Follow local signs."},
+{q:"Someone is choking but coughing effectively. You should…",a:["Back blows immediately","Encourage coughing and watch closely","Put fingers in their mouth"],c:1,why:"An effective cough clears airways best. Back blows/chest thrusts are for ineffective cough."}];
+let quizState=[];
+function renderQuiz(){quizState=QUIZ.map(()=>-1);
+$("#quizBox").innerHTML=QUIZ.map((q,i)=>"<div class='detail'><h3>"+(i+1)+". "+q.q+"</h3>"+
+q.a.map((a,j)=>"<button class='ghost' data-q='"+i+"' data-a='"+j+"' style='display:block;width:100%;text-align:left;margin-bottom:8px'>"+a+"</button>").join("")+
+"<p class='muted' id='quizWhy"+i+"'></p></div>").join("");
+$$("#quizBox [data-q]").forEach(b=>b.addEventListener("click",()=>answerQuiz(+b.dataset.q,+b.dataset.a)));
+$("#quizScore").textContent="Score: 0 / "+QUIZ.length;}
+function answerQuiz(i,j){if(quizState[i]>=0)return;quizState[i]=j;const q=QUIZ[i];
+$$("#quizBox [data-q='"+i+"']").forEach(b=>{const a=+b.dataset.a;
+b.classList.toggle("on",a===q.c);b.disabled=true;
+if(a===j&&j!==q.c)b.style.borderColor="#f87171";});
+$("#quizWhy"+i).textContent=(j===q.c?"✅ Correct. ":"❌ Not quite. ")+q.why;
+const score=quizState.filter((s,k)=>s===QUIZ[k].c).length;
+const done=quizState.filter(s=>s>=0).length;
+$("#quizScore").textContent="Score: "+score+" / "+QUIZ.length+(done===QUIZ.length?(score===QUIZ.length?" — perfect! Now book a certified course. ⛑️":" — tap Restart to try again."):"");}
+$("#quizRestart").addEventListener("click",renderQuiz);renderQuiz();
+
+/* links */
+const LINKS=[
+{name:"St John Ambulance Australia",url:"https://www.stjohn.org.au/",tag:"OFFICIAL",body:"First aid courses, kits and current Australian first aid guidance from St John."},
+{name:"Australian Red Cross",url:"https://www.redcross.org.au/",tag:"OFFICIAL",body:"First aid training and guidance from Australian Red Cross."},
+{name:"healthdirect Australia",url:"https://www.healthdirect.gov.au/",tag:"OFFICIAL",body:"Australian government health information service — general health and first aid information."},
+{name:"Triple Zero (000) — emergency info",url:"https://www.triplezero.gov.au/",tag:"OFFICIAL",body:"Official information about calling 000 in Australia: when to call and what happens."}];
+function showLink(i){const l=LINKS[i];
+$("#linkDetail").innerHTML="<h3>"+l.name+"</h3><p>"+l.body+"</p><p class='linkurl'>"+l.url+"</p>"+
+"<div class='row'><a class='linkcard' style='margin:0' href='"+l.url+"' target='_blank' rel='noopener noreferrer'><b>Open official site ›</b></a>"+
+"<button class='ghost' id='copyLink'>Copy link</button></div><p class='muted' id='copyMsg'></p>";
+$("#copyLink").addEventListener("click",async()=>{try{await navigator.clipboard.writeText(l.url);$("#copyMsg").textContent="Link copied.";}
+catch(e){$("#copyMsg").textContent="Copy not available — long-press the link above.";}});}
+$("#linkList").innerHTML=LINKS.map((l,i)=>"<button class='tile' data-link='"+i+"' style='display:block;width:100%;margin-bottom:10px'><b>"+l.name+"<span class='tag'>"+l.tag+"</span></b><span>"+l.body+"</span></button>").join("");
+$$("#linkList [data-link]").forEach(b=>b.addEventListener("click",()=>showLink(+b.dataset.link)));
+showLink(0);
+</script></body></html>
